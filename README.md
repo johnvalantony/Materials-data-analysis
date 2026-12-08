@@ -31,6 +31,8 @@ with three increasingly substantial sub-projects documented below.
 
 ## 📊 Project 1 — Bandgap Analysis & Application Prediction
 
+[Download the Project 1 presentation](Project_1_Bandgap_Analysis.pptx)
+
 ### Chart 1 — Bandgap Comparison Across 10 Materials
 ![Bandgap Chart](bandgap_analysis_v2.png)
 
